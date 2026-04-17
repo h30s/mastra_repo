@@ -1,0 +1,20 @@
+{
+  "name": "mastra-repro-evented-parallel-multi-suspend",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Minimal repro: parallel workflow with two suspend() branches; compare default vs evented engine.",
+  "scripts": {
+    "repro": "tsx src/repro.ts",
+    "repro:default": "tsx src/repro.ts --engine=default",
+    "repro:evented": "tsx src/repro.ts --engine=evented"
+  },
+  "dependencies": {
+    "@mastra/core": "^1.26.0",
+    "zod": "^3.24.0"
+  },
+  "devDependencies": {
+    "tsx": "^4.20.3",
+    "typescript": "^5.9.3"
+  }
+}
